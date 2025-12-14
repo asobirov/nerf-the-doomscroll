@@ -1,0 +1,27 @@
+{
+  "name": "@nerf-the-doomscroll/api",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "type": "module",
+  "scripts": {},
+  "devDependencies": {
+    "typescript": "catalog:",
+    "@nerf-the-doomscroll/config": "workspace:*"
+  },
+  "dependencies": {
+    "@trpc/server": "catalog:",
+    "@trpc/client": "catalog:",
+    "hono": "catalog:",
+    "drizzle-orm": "catalog:",
+    "@types/pg": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:",
+    "@nerf-the-doomscroll/db": "workspace:*"
+  }
+}
